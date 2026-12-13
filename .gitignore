@@ -1,0 +1,12 @@
+# Original course slides (professor's material) and extraction scratch
+*.pdf
+_extract/
+_preview/
+video/*.log
+videos/*_work/
+__pycache__/
+.DS_Store
+.claude/
+_tmp/
+video/videos/
+videos/_r*/
